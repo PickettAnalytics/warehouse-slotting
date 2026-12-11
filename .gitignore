@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Raw and processed data are never committed; data/SHA256SUMS is.
+data/raw/
+data/processed/
+outputs/
